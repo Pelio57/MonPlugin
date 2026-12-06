@@ -2,8 +2,13 @@ cmake_minimum_required(VERSION 3.22)
 project(UndergroundMelody VERSION 1.0.0)
 set(CMAKE_CXX_STANDARD 17)
 
+# On télécharge JUCE directement depuis GitHub (version stable)
 include(FetchContent)
-FetchContent_Declare(JUCE GIT_REPOSITORY https://github.com/juce-framework/JUCE.git GIT_TAG master)
+FetchContent_Declare(
+  JUCE
+  GIT_REPOSITORY https://github.com/juce-framework/JUCE.git
+  GIT_TAG 7.0.9
+)
 FetchContent_MakeAvailable(JUCE)
 
 juce_add_plugin(UndergroundMelody
